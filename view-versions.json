@@ -1,0 +1,29 @@
+{
+"versions": [
+{
+"value": "1.21.1",
+"value_forge": "forge-1.21.1-52.1.20",
+"name": "1.21.1"
+},
+
+{
+"value": "1.21",
+"value_forge": "forge-1.21.1-52.1.21",
+"name": "1.21"
+},
+
+{
+"value": "1.20.6",
+"value_forge": "forge-1.20.6-50.2.14",
+"name": "1.20.6"
+},
+{
+},
+
+{
+"value": "1.20.1",
+"value_forge": "forge-1.20.1-47.1.0",
+"name": "1.20.1"
+}
+]
+}
