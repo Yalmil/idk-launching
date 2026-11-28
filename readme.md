@@ -1,42 +1,20 @@
-> Ya me he confundido varias veces con los archivos, asi que lo documentaré aquí:
-
-- **Index.js** --> *Es un archivo hecho para realizar pruebas de código.*
+- **Index.js** --> *Es el proceso principal de la aplicación.*
 
 `¿Para que sirve?`
 
-*Es básicamente el código de **app.js**, pero usado para probar cosas y que no rompan el código principal.*
+*Este archvio maneja toda la lógica del Launcher*
 
 
-`Función principal:`  *Archivo de prueba*
+`Función principal:`  *Archivo principal*
 
-
-- **App.js** --> *Archivo principal que gestiona todo.*
-
-`¿Para que sirve?`
-
-*Proceso principal de la aplicación, sin el, no hay nada*
-
-
-`Función principal:`  *Proceso principal*
-
-
-- **Launcher.js** --> *Es un **"Index.js"** antiguo, ya no se usa y está obsoleto*
+- **Versions.json** --> *Archivo usado para verificar las versiones, se usará en la próxima versión*
 
 `¿Para que sirve?`
 
-*Es una copia de **Index.js** usada en las primeras versiones de desarrolado. Actualmente obsoleta remplazada por **"Index.js"***
+*Es un archivo que contiene todas las versiones, está desactualizado, no se usa actualmente pero se usará en el futuro*
 
 
-`Función principal:`  *Archivo obsoleto*
-
-- **Versions.json** --> *Archivo usado para verificar las versiones, está obsoleto porque no logré hacer que funcionará*
-
-`¿Para que sirve?`
-
-*Es un archivo que contiene todas las versiones, está desactualizado, ya no se usa y es candidato a eliminación*
-
-
-`Función principal:`  *Archivo obsoleto*
+`Función principal:`  *Archivo no usado actualmente*
 
 - **index.html** --> *Archivo que se usará en el futuro*
 
@@ -55,4 +33,4 @@ Para iniciar el juego es sencillo.
 1. Descarga la versión más reciente.
 2. Descomprime el zip.
 3. Descarga las dependencias con "npm install"
-4. Abre tú terminal (Windows) y escribe "node nombre.js"
+4. Abre tú terminal (Windows) y escribe "node index.js"
